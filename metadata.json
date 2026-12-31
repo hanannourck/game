@@ -1,0 +1,6 @@
+{
+  "name": "CyberMatch",
+  "description": "A sleek 6x6 cybersecurity match-3 puzzle game with glassmorphic bevels, animated caustics, Canvas bloom combos, and zero external dependencies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
